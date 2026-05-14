@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yapay Zeka Metin Dedektörü</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="background-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+    </div>
+
+    <div class="container">
+        <header>
+            <h1>Yapay Zeka Dedektörü</h1>
+            <p>Metnini yapıştır, insan mı yoksa yapay zeka mı yazdığını hemen öğren!</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <textarea id="text-input" placeholder="Analiz etmek istediğiniz metni buraya yazın veya yapıştırın..."></textarea>
+                <button id="analyze-btn">
+                    <span class="btn-text">Analiz Et</span>
+                    <div class="spinner hidden"></div>
+                </button>
+            </div>
+
+            <div id="result-section" class="result-section hidden">
+                <h2 id="result-title">Sonuç: <span id="result-label"></span></h2>
+                <div class="confidence-bar-container">
+                    <div id="confidence-bar" class="confidence-bar"></div>
+                </div>
+                <p id="confidence-text">Güven Oranı: %0</p>
+            </div>
+            
+            <div id="error-message" class="error-message hidden"></div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

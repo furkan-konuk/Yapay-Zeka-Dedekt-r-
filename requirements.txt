@@ -1,0 +1,14 @@
+scikit-learn==1.4.0
+transformers==4.38.0
+torch>=2.0.0
+pandas==2.2.0
+numpy==1.26.0
+nltk==3.8.1
+matplotlib==3.8.0
+seaborn==0.13.0
+kaggle
+datasets
+accelerate>=0.21.0
+tqdm
+xgboost
+flask
